@@ -1,0 +1,17 @@
+{
+  "name": "dvo-terraform-opentofu-modules",
+  "displayName": "Reusable Terraform and OpenTofu Infrastructure-as-Code Modules (Xây dựng Module Infrastructure-as-Code với Terraform và OpenTofu)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-terraform-opentofu-modules",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Reusable Terraform and OpenTofu Infrastructure-as-Code Modules | Xây dựng Module Infrastructure-as-Code với Terraform và OpenTofu - Thiết kế hạ tầng Terraform và OpenTofu dạng module",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-terraform-opentofu-modules (Xây dựng Module Infrastructure-as-Code với Terraform và OpenTofu) to my current task",
+    "Validate inputs and checklist for dvo-terraform-opentofu-modules"
+  ]
+}
